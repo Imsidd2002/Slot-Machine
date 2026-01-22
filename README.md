@@ -1,16 +1,62 @@
-# React + Vite
+# 🎰 Mega Casino Slots
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A professional, high-stakes Slot Machine web application built with **React** and **Vite**. Featuring premium aesthetics, smooth animations, and a complete gambling logic system.
 
-Currently, two official plugins are available:
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+##  Features
 
-## React Compiler
+-   **Premium UI**: Sleek dark mode with gold accents and glassmorphism.
+-   **Deposit System**: Manage your virtual bankroll with an initial deposit.
+-   **Dynamic Betting**: Choose how many lines to bet on (1-3) and your stake per line.
+-   **Win Calculation**: Intelligent algorithm that checks for matches and calculates payouts based on symbol value.
+-   **History Tracking**: Keep track of your last 5 spins including wins and losses.
+-   **Responsive Design**: Optimized for a desktop-first premium experience.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Getting Started
 
-## Expanding the ESLint configuration
+### Prerequisites
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+-   [Node.js](https://nodejs.org/) (v16.0.0 or higher)
+-   npm (v7.0.0 or higher)
+
+### Installation
+
+1.  **Clone the repository**:
+    ```bash
+    git clone https://github.com/Imsidd2002/Slot-Machine.git
+    cd Slot-Machine
+    ```
+
+2.  **Install dependencies**:
+    ```bash
+    npm install
+    ```
+
+3.  **Run the development server**:
+    ```bash
+    npm run dev
+    ```
+
+4.  **Open in your browser**:
+    Navigate to `http://localhost:5173`.
+
+## Tech Stack
+
+-   **Frontend**: React.js
+-   **Bundler**: Vite
+-   **Styling**: Pure CSS (Custom Animations & Glassmorphism)
+-   **Icons/Symbols**: Unicode Emojis (💎, 🎰, 🍒, 🍋)
+
+## Project Structure
+
+-   `src/App.jsx`: Main game controller and state management.
+-   `src/utils/gameLogic.js`: Core slot machine engine (spinning, spinning, win detection).
+-   `src/index.css`: Custom design system and animations.
+-   `cli-version/`: Original console-based implementation.
+
+## 📄 License
+
+This project is open-source and available under the MIT License.
